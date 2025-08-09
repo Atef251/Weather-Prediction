@@ -1,0 +1,248 @@
+<html>
+    <head>
+        <link href="css/all.min.css" rel="stylesheet">
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/style.css" rel="stylesheet">
+<title>Weather Prediction</title>
+    </head>
+
+<body class=" w-100 ">
+
+
+<main class="bg-dark">
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid">
+            <div class=" ms-5">
+                <img src="images/logo@2x.png">
+                <a class="navbar-brand" href="#">Wheather</a>
+                <small class="site-description  text-white d-block ">tagline goes here</small>
+            </div>
+          
+            
+          
+          <button class="navbar-toggler rounded-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fa fa-bars p-2"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav align-items-center me-5 mb-2 mb-lg-0">
+            
+                <li class="nav-item m-3">
+                <a class="nav-link active homebtn home" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item m-3">
+                <a class="nav-link a" href="#">News</a>
+              </li>
+              <li class="nav-item m-3">
+                <a class="nav-link a" href="#">Live Cameras</a>
+              </li>
+              <li class="nav-item m-3">
+                <a class="nav-link a" href="#">Photos</a>
+              </li>
+             
+              <li class="nav-item m-3">
+                <a class="nav-link contactbtn a" href="#">Contact</a>
+              </li>
+
+            </ul>
+          
+          </div>
+        </div>
+      </nav>
+</main>
+
+
+
+<div id="weather" class="bg-dark position-relative   ">
+
+  <div class=" hero " >
+
+    
+  <div class=" container">
+    <div class=" row g-4">
+        <div class=" col-12  ">
+          <form action="#" class="subscribe-form position-relative ">
+            <input type="text" class="input search" placeholder="Find your location">
+          <input type="button" value="Find" class="find rounded-5 position-absolute ">
+           </form>
+     </div>
+       </div>
+  </div>
+  </div>
+
+
+
+  <div class=" container cont  ">
+    <div class=" row cards g-5">
+      <div id=" today " class=" col-lg-4 col-md-8 offset-lg-0 offset-md-2 ">
+        <div class="card text-bg-secondary h-100  mb-3" >
+          <div class="card-header d-flex justify-content-between">
+    <div class="Today">
+
+    </div>
+<span class="date"></span>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title"></h5>
+    <p class="tempToday fs-1 fw-bold" ></p>
+    <div >
+      <img id="icons">
+      <div class="custom text-info"></div>
+    </div>
+<div class="imgs d-flex">
+  <div>
+    <img src="images/icon-umberella@2x.png">
+    <span class="rain"></span>
+  </div>
+  <div>
+    <img src="images/icon-wind@2x.png">
+    <span class="wind"></span>
+  </div>
+  <div>
+    <img src="images/icon-compass@2x.png">
+    <span class="winddir"></span>
+  </div>
+</div>
+
+  </div>
+</div>
+  </div>
+
+   <div id="tomorow" class=" col-lg-4 col-md-8 offset-lg-0 offset-md-2 d-none ">
+<div class="card text-bg-dark mb-3 h-100" >
+  <div class="card-header text-center Tomorow "></div>
+  <div class="card-body d-flex flex-column align-items-center ">
+    <img id="icons-2" style="width: 30%;" >
+    <div class=" fs-3 m-3 maxTempTomorrow" ></div>
+    <div class=" fs-6 m-3 minTempTomorrow"></div>
+    <div class="custom2 text-info m-3"></div> 
+  </div>
+</div>
+    </div>
+
+   <div id="dayAfter" class=" col-lg-4 col-md-8 offset-lg-0 offset-md-2 d-none ">
+<div class="card text-bg-secondary h-100  mb-3" >
+  <div class="card-header text-center DayAfter"></div>
+  <div class="card-body d-flex flex-column align-items-center ">
+    <img id="icons-3" style="width: 30%;" >
+    <div class=" fs-3 m-3 maxTempdayAfter" ></div>
+    <div class=" fs-6 m-3 minTempdayAfter">27.3°</div>
+    <div class="custom3 text-info m-3"></div> 
+  </div>
+</div>
+        </div>
+
+     </div>
+    </div>
+
+  </div>
+    
+
+
+
+<section id="contact" class="bg-dark d-none cont2 ">
+  <div class="container">
+    <div class=" breadcrumb ">
+<a href="">Home</a>
+<span><i class="fa-solid fa-arrow-right  mt-2 m-2"></i></span>
+<span class=" text-white">Contact</span>
+    </div>
+  </div>
+
+<div class="fullwidth-block text-white">
+<div class=" container">
+  <div class=" row  ">
+
+<div class=" col-lg-5 ">
+  <!-- <div contact-details>
+    <div class="map" data-latitude="-6.897789" data-longitude="107.621735">
+  </div> -->
+  <div class="contact-info">
+    <address class=" d-flex">
+      <i class="fa-solid fa-location-dot text-info m-2"></i>
+      <p>Company Name INC. <br>
+      2803 Avenue Street, Los Angeles</p>
+    </address>
+    <phone-email class=" d-flex">
+     <div class="d-flex">
+      <i class="fa-solid fa-phone text-info m-2"></i>
+    <p>  +1 800 314 235</p> 
+     </div>
+     <div class=" d-flex mx-3">
+      <i class="fa-solid fa-envelope text-info m-1"></i>
+      <p>contact@companyname.com</p>
+     </div>
+
+    </phone-email>
+  </div>
+</div>
+
+<div class="col-lg-6 offset-lg-1 user " >
+  
+  <h2 class="section-title">Contact us</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi consectetur inventore ducimus, facilis, numquam id soluta omnis eius recusandae nesciunt vero repellat harum cum. Nisi facilis odit hic, ipsum sed!</p>
+
+<form class="contact-form">
+<div class="row g-3">
+  <div class="col-md-6 ">
+    <input type="text" class=" rounded-5" placeholder="Your name...">
+  </div>
+  <div class="col-md-6">
+    <input type="email" class=" rounded-5"  placeholder="Your eamil...">
+  </div>
+  <div class="col-md-6">
+    <input type="text" class=" rounded-5"  placeholder="Company name...">
+    </div>
+    <div class="col-md-6">
+      <input type="text" class=" rounded-5"  placeholder="Website...">
+    </div>
+</div>
+<textarea name="" rows="5" class=" rounded-4" placeholder="Message..."></textarea>
+
+</form>
+<div class="text-right">
+  <input type="submit" class="btn btn-info position-absolute end-0 rounded-5" placeholder="Send message">
+</div>
+</div>
+
+
+  </div>
+</div>
+</div>
+</section>
+
+
+
+
+<footer >
+
+  <div class=" container">
+<div class=" row g-2">
+    <div class=" col-md-8  ">
+      <form action="#" class="subscribe-form position-relative ">
+        <input type="text" class="input " placeholder="Enter your email to subscribe..">
+        <input type="submit" value="Subscribe" class="subs  position-absolute ">
+       </form>
+    </div>
+
+
+    <div class="col-md-3 col-md-offset-1">
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-google-plus"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+        </div>
+    </div>
+
+</div>
+
+<p class="colophon text-white mt-4">Copyright 2025 Company name. Designed by Themezy. All rights reserved</p>
+  </div>
+</footer>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
